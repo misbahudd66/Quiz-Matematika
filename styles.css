@@ -1,0 +1,35 @@
+body {
+    font-family: 'DM Sans', sans-serif;
+}
+
+.btn-option {
+    transition: all 0.2s ease;
+}
+
+.btn-option:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+}
+
+.correct {
+    background: #22c55e !important;
+    color: white !important;
+    border-color: #16a34a !important;
+}
+
+.wrong {
+    background: #ef4444 !important;
+    color: white !important;
+    border-color: #dc2626 !important;
+}
+
+/* Animasi sederhana */
+@keyframes pop {
+    0% { transform: scale(0.8); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+#result-emoji {
+    animation: pop 0.6s ease;
+}
